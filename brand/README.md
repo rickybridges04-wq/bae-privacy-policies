@@ -2,4 +2,4 @@
 
 Public brand files for Bridges AI Enterprises (social profile pictures, listings).
 
-- `bae-logo.jpg` — BAE logo (512x512), from BAE HQ's app icon.
+- `bae-logo.jpg` / `bae-logo.png` — BAE logo (512x512): BAE + BRIDGES AI ENTERPRISES, copper on navy.
