@@ -1,7 +1,7 @@
 # LedgerSnap Privacy Policy
 
 **App:** LedgerSnap, also listed as Receipt Genius Pro (app ID `com.bridgesai.ledgersnap`)
-**Publisher:** Bridges AI Enterprises LLC, 2804 Mishawaka Ave, South Bend, IN 46616, USA
+**Publisher:** Bridges AI Enterprises LLC, 2804 Mishawaka Ave, South Bend, IN 46615, USA
 **Contact:** baesupport26@gmail.com
 **Effective date:** [SET ON APPROVAL]
 
@@ -83,5 +83,5 @@ If we change this policy, we will update the effective date above. If the change
 ## 11. Contact
 
 Bridges AI Enterprises LLC
-2804 Mishawaka Ave, South Bend, IN 46616, USA
+2804 Mishawaka Ave, South Bend, IN 46615, USA
 baesupport26@gmail.com

@@ -1,7 +1,7 @@
 # LedgerSnap Terms of Service
 
 **App:** LedgerSnap, also listed as Receipt Genius Pro
-**Provider:** Bridges AI Enterprises LLC, 2804 Mishawaka Ave, South Bend, IN 46616, USA ("we," "us")
+**Provider:** Bridges AI Enterprises LLC, 2804 Mishawaka Ave, South Bend, IN 46615, USA ("we," "us")
 **Contact:** baesupport26@gmail.com
 **Effective date:** December 30, 2026
 
@@ -68,5 +68,5 @@ We may update these terms. We will change the effective date above, and if the c
 ## 14. Contact
 
 Bridges AI Enterprises LLC
-2804 Mishawaka Ave, South Bend, IN 46616, USA
+2804 Mishawaka Ave, South Bend, IN 46615, USA
 baesupport26@gmail.com
