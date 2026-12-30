@@ -3,7 +3,7 @@
 **App:** LedgerSnap, also listed as Receipt Genius Pro
 **Provider:** Bridges AI Enterprises LLC, 2804 Mishawaka Ave, South Bend, IN 46616, USA ("we," "us")
 **Contact:** baesupport26@gmail.com
-**Effective date:** [SET ON APPROVAL]
+**Effective date:** December 30, 2026
 
 These terms govern your use of LedgerSnap. By creating an account or using LedgerSnap, you agree to them. If you use LedgerSnap for a business, you confirm you are allowed to accept these terms on that business's behalf.
 
@@ -37,7 +37,7 @@ You agree not to:
 
 ## 7. Subscriptions and payment
 
-Paid plans renew automatically each billing period until you cancel. Prices are shown before you buy. Payments are processed by Stripe on the web, or by the app store where its billing applies. You can cancel at any time. Cancellation stops the next renewal, and you keep access until the end of the period you paid for. Deleting your account also cancels a Stripe-billed subscription. Payments are not refunded except where the law or the app store's own refund policy requires it.
+Paid plans renew automatically each billing period until you cancel. Prices are shown before you buy. Payments are processed by Stripe on the web, or by the app store where its billing applies. You can cancel at any time. Cancellation stops the next renewal, and you keep access until the end of the period you paid for. Deleting your account also cancels a Stripe-billed subscription. Refunds follow the [Bridges AI Refund Policy](https://apps.bridgesaienterprises.org/refunds): you have 14 days to ask for a refund on what you haven't used. If you paid through Google Play or another app store, that store's refund rules apply too.
 
 We may change prices for future billing periods. We will give you notice first.
 
