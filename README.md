@@ -3,5 +3,5 @@
 This repository hosts publicly-accessible privacy policy pages for apps
 published by Bridges AI Enterprises.
 
-- [Master Privacy Policy](MASTER_PRIVACY_POLICY.md)
+- [Bridges AI Privacy Policy](https://apps.bridgesaienterprises.org/privacy)
 - Per-app policies are in the [`apps/`](apps/) folder

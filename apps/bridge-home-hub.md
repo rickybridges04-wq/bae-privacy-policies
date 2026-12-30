@@ -1,114 +1,33 @@
-# Privacy Policy — Bridge Home Hub
+# Privacy Policy — Bridges Home Improvements
 
-# Bridges AI Enterprises — Privacy Policy (Portfolio-Wide)
+**Business:** Bridges Home Improvements, South Bend, Indiana, USA
+**Contact:** bridgeshomeimprovements22@gmail.com
+**Effective date:** December 30, 2026
 
-**Effective date:** [FILL IN ON PUBLISH]
-**Applies to:** All apps published by Bridges AI Enterprises ("BAE," "we,"
-"us"), unless a specific app links to a more specific addendum below, in
-which case both this document and that addendum apply together.
+This policy covers the Bridges Home Improvements website. Bridges Home Improvements is a painting and drywall contractor.
 
-*This is a starting-point draft based on BAE's actual technical
-architecture (see `docs/PRIVACY_NOTES.md`). It is not a substitute for
-review by a licensed attorney, particularly for apps handling health,
-financial, biometric, or age-restricted content — see the per-category
-addenda for those.*
+## What we collect
 
-## 1. Who we are
+- **What you send us:** your name, phone number, email, address, photos and project details when you ask for an estimate or contact us.
+- **Job records:** estimates, invoices and messages if you hire us.
+- **Technical records:** basic logs that keep the website working and safe.
 
-Bridges AI Enterprises is a single-owner software portfolio. Every app in
-this portfolio shares common backend infrastructure (the "BAE AI Gateway")
-for AI features, so this policy is written once and applies across apps,
-with app-specific detail layered on top where an app's data is meaningfully
-different from the norm.
+## How we use it
 
-## 2. What we collect
+We use it to reply to you, prepare estimates, schedule and do the work, and keep business and tax records. We don't sell your information or share it with advertisers.
 
-**Account/identity data:** whatever the individual app requires to function
-(e.g., email for login) — collected by that app, not by us on its behalf
-except where noted.
+## Who helps us
 
-**Usage and prompt data:** if the app includes AI features, your inputs
-(chat messages, generation prompts) pass through our shared AI Gateway.
-These are encrypted at rest. We do not run content moderation or scrub
-personal information from what you type before storing it — avoid entering
-information you don't want retained if you're unsure.
+The website runs on software from Bridges AI Enterprises LLC, a separate company with the same owner. Hosting, storage and email companies also process your information for us. AI tools may help us sort requests and draft replies. We may share information when the law requires it.
 
-**Payment data:** if the app has paid features, payment is processed by
-Stripe. We store a card fingerprint (not your card number) and a Stripe
-customer ID, used only to detect the same card being used to abuse free
-trial credits across multiple accounts.
+## How long we keep it, and your choices
 
-**Device/technical data:** standard technical logs (timestamps, error
-data) for reliability and abuse prevention.
+We keep requests and job records for as long as we need them for the work, warranty questions and taxes. To see, correct or delete your information, email bridgeshomeimprovements22@gmail.com.
 
-## 3. How we use it
+## Children
 
-- To provide the app's core functionality
-- To operate AI features (routing your input to a language model and
-  returning the result)
-- To prevent fraud and abuse of free-credit systems
-- We do not sell personal data to third parties
-- We do not use your data to train AI models
+The website is for adults hiring a contractor. It isn't directed to children under 13.
 
-## 4. Who we share it with
+## Changes
 
-- **AI model providers** (e.g., Anthropic), to generate a response to your
-  input — sent per-request, not stored by the provider beyond their own
-  standard retention policy
-- **Stripe**, for payment processing, if the app has paid features
-- **Media generation providers** (e.g., fal.ai, ElevenLabs), only for apps
-  with image/video/voice generation features
-- We do not share data with data brokers or advertisers
-
-## 5. Your rights
-
-You can request:
-- **Access** to what data we hold associated with your account
-- **Deletion** of your account and associated data
-
-To make either request, contact: baesupport26@gmail.com
-
-Note: some data (e.g., anonymized usage logs not linked to an account
-identifier) may not be deletable on an individual basis because it isn't
-stored in an individually-identifiable way.
-
-## 6. Data retention
-
-Data is retained as long as your account is active, plus a reasonable
-period afterward for fraud prevention and legal compliance, unless you
-request earlier deletion.
-
-## 7. Children's privacy
-
-Our apps are not directed at children under 13, and we do not knowingly
-collect data from children under 13. If a specific app is intended for a
-younger audience, that app's own policy addendum will say so explicitly
-and describe additional safeguards.
-
-## 8. Changes to this policy
-
-We may update this policy as apps or infrastructure change. Material
-changes will update the effective date above.
-
-## 9. Contact
-
-Bridges AI Enterprises
-baesupport26@gmail.com
-
-
----
-
-## Addendum: Location / Vehicle Diagnostic Apps
-
-*Applies in addition to the Master Privacy Policy for apps that access
-device location or connect to vehicle diagnostic hardware (OBD-I/II).*
-
-**Location data:** if this app requests location access (e.g., to search
-nearby properties or plan a route), that data is used only to provide
-the requested feature and is not sold to advertisers or data brokers.
-
-**Vehicle diagnostic data:** if this app connects to your vehicle's OBD
-port, it can read diagnostic codes and sensor data from your vehicle.
-This data is used only to display diagnostics back to you and is not
-shared with insurers, manufacturers, or third parties without your
-explicit action.
+We'll post changes here and update the date above.
