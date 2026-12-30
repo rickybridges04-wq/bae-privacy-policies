@@ -1,11 +1,11 @@
-# Mason Privacy Policy
+# QuoteFlow Pro Privacy Policy
 
-**App:** Mason, also called QuoteFlow Pro (Android package `com.bridgesai.mason`, web app at job-boss-app.lovable.app)
+**App:** QuoteFlow Pro, formerly called Mason (Android package `com.bridgesai.mason`, web app at job-boss-app.lovable.app)
 **Publisher:** Bridges AI Enterprises LLC, 2804 Mishawaka Ave, South Bend, IN 46616, USA
 **Contact:** baesupport26@gmail.com
-**Effective date:** October 17, 2026
+**Effective date:** December 30, 2026
 
-Mason is a quoting, measuring and billing tool for trades contractors. This policy explains what Mason collects, why, who it is shared with, and how to delete it.
+QuoteFlow Pro is a quoting, measuring and billing tool for trades contractors. This policy explains what QuoteFlow Pro collects, why, who it is shared with, and how to delete it.
 
 ## 1. What we collect
 
@@ -17,15 +17,15 @@ Mason is a quoting, measuring and billing tool for trades contractors. This poli
 
 **Employee and payroll information you enter.** This includes employee names, pay rates, hours and pay stubs you create in the payroll section.
 
-**Photos and drawings.** These are jobsite photos you take or upload, photos of hand sketches, the drawings you make, and images Mason generates from them, such as before-and-after renders.
+**Photos and drawings.** These are jobsite photos you take or upload, photos of hand sketches, the drawings you make, and images QuoteFlow Pro generates from them, such as before-and-after renders.
 
 **Voice recordings.** When you use voice-to-quote, the recording is sent for transcription. We keep the resulting text, not the audio.
 
-**Payment information.** Subscription payments are processed by Stripe. Mason never sees or stores your full card number. We store your subscription status and Stripe customer reference.
+**Payment information.** Subscription payments are processed by Stripe. QuoteFlow Pro never sees or stores your full card number. We store your subscription status and Stripe customer reference.
 
 **Technical information.** Basic logs are kept for reliability and security. These include timestamps, error messages and the pages and features used.
 
-Mason does not collect your precise location. Mason does not use advertising identifiers and does not show ads.
+QuoteFlow Pro does not collect your precise location. QuoteFlow Pro does not use advertising identifiers and does not show ads.
 
 ## 2. How we use it
 
@@ -39,7 +39,7 @@ We do not sell your personal information. We do not use your data, or your custo
 
 ## 3. Who we share it with
 
-We share information only with the service providers needed to run Mason, and only what each one needs:
+We share information only with the service providers needed to run QuoteFlow Pro, and only what each one needs:
 
 | Provider | What they receive | Why |
 |---|---|---|
@@ -61,7 +61,7 @@ We keep your data while your account is open. When you delete your account, we d
 
 **In the app:** go to **Settings → Company profile & branding → Danger zone → Delete my account**, then type DELETE to confirm. This removes your login and all of your data immediately.
 
-**Without the app:** see [How to delete your Mason account](mason-delete-account.md), or email baesupport26@gmail.com from the email address on your account.
+**Without the app:** see [How to delete your QuoteFlow Pro account](mason-delete-account.md), or email baesupport26@gmail.com from the email address on your account.
 
 ## 6. Security
 
@@ -69,7 +69,7 @@ Data is encrypted in transit (HTTPS). Each user's records are stored separately,
 
 ## 7. Children
 
-Mason is a business tool for adults. It is not directed at children under 13, and we do not knowingly collect their information.
+QuoteFlow Pro is a business tool for adults. It is not directed at children under 13, and we do not knowingly collect their information.
 
 ## 8. Your choices and rights
 
